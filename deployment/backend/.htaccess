@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*)$ app.py [L]
+
+# Python CGI
+AddHandler cgi-script .py
+Options +ExecCGI
